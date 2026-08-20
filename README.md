@@ -24,7 +24,7 @@
 * **PokeAPI:** [https://pokeapi.co/](https://pokeapi.co/) - Se utilizan los endpoints `pokemon/{id}` para obtener detalles y arte oficial.
 
 ## Instrucciones de Ejecución
-1. **Clonar el repositorio:** `git clone https://github.com/daxon999/wearpokemon.git`
+1. **Clonar el repositorio:** `git clone https://github.com/daxon999/wear_pokemon.git`
 2. **Abrir en Android Studio:** Importar el proyecto utilizando Android Studio (versión Ladybug o superior recomendada).
 3. **Sincronizar Gradle:** Asegurarse de que la sincronización de Gradle finalice correctamente.
 4. **Configurar Emulador/Reloj:** Utilizar un emulador de Wear OS (preferiblemente redondo) con API 30 o superior.
@@ -32,9 +32,9 @@
 6. **Uso:** Presiona el botón "ALEATORIO" para cargar un nuevo Pokémon.
 
 ## Capturas de Pantalla
-A continuación se muestra el funcionamiento de la aplicación en un emulador de Wear OS:
+A continuación se muestra el funcionamiento de la aplicación en un emulador de Wear OS y la captura de las instrucciones dadas a la ia:
 
-| Pantalla de Inicio | Pokémon Descubierto | Detalle de Tipos |
+| Captura de IA | Interfaz Inicial | Interfaz en Ejecucion |
 | :---: | :---: | :---: |
 | ![Inicio](screenshots/captura_inicio.png) | ![Pokémon](screenshots/captura_pokemon.png) | ![Detalle](screenshots/captura_detalle.png) |
 
